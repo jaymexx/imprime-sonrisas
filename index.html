@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Imprime Sonrisas · FabLab solidario en 3D</title>
+<meta name="description" content="Actividad de aprendizaje-servicio: alumnado de 3º de ESO del IES Gran Capitán diseña e imprime en 3D productos de apoyo para personas mayores con Alzheimer o Parkinson.">
+<meta property="og:title" content="Imprime Sonrisas · FabLab solidario en 3D">
+<meta property="og:description" content="3º de ESO diseña e imprime en 3D productos de apoyo para el Centro de Día Pirámides (Madrid).">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ff6b4a'/%3E%3Ccircle cx='22' cy='25' r='5' fill='white'/%3E%3Ccircle cx='42' cy='25' r='5' fill='white'/%3E%3Cpath d='M17 38q15 16 30 0' stroke='white' stroke-width='6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+
+<div class="progress" aria-hidden="true"><span id="progress"></span></div>
+
+<header class="nav" id="nav">
+  <a href="#inicio" class="brand"><span class="brand-dot" aria-hidden="true"></span>Imprime Sonrisas</a>
+  <nav aria-label="Secciones">
+    <a href="#porque">Por qué</a>
+    <a href="#como">Cómo</a>
+    <a href="#materias">Materias</a>
+    <a href="#ods">ODS</a>
+    <a href="#evaluacion">Evaluación</a>
+    <a href="#reflexion">Reflexión</a>
+    <a href="#detalle">Más detalle</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="blob b1" aria-hidden="true"></div>
+  <div class="blob b2" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <div class="hero-text">
+      <p class="eyebrow">Aprendizaje-servicio · IES Gran Capitán · 3º ESO</p>
+      <h1>Imprime <span class="grad">Sonrisas</span></h1>
+      <p class="lead">El alumnado diseña e imprime en 3D productos de apoyo y objetos sensoriales para personas mayores con Alzheimer o Parkinson del <strong>Centro de Día Pirámides</strong> (Arganzuela, Madrid).</p>
+      <ul class="chips">
+        <li>6 semanas</li>
+        <li>~20 sesiones</li>
+        <li>4 materias</li>
+        <li>2 visitas</li>
+        <li>250 €</li>
+      </ul>
+      <div class="cta">
+        <a class="btn primary" href="#como">Ver cómo funciona</a>
+        <a class="btn ghost" href="#detalle">Documento completo</a>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 400 400" id="printer">
+        <defs>
+          <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#ff8a5c"/>
+            <stop offset="1" stop-color="#ff4f7b"/>
+          </linearGradient>
+          <pattern id="layers" width="8" height="6" patternUnits="userSpaceOnUse">
+            <rect width="8" height="6" fill="url(#g)"/>
+            <rect y="5" width="8" height="1" fill="rgba(0,0,0,.12)"/>
+          </pattern>
+          <clipPath id="clip"><rect id="clipRect" x="0" y="400" width="400" height="0"/></clipPath>
+        </defs>
+        <ellipse cx="200" cy="352" rx="150" ry="14" fill="rgba(20,30,60,.08)"/>
+        <rect x="40" y="336" width="320" height="12" rx="6" fill="#1f2a44"/>
+        <g clip-path="url(#clip)">
+          <circle cx="200" cy="190" r="140" fill="url(#layers)"/>
+          <circle cx="152" cy="160" r="18" fill="#fff"/>
+          <circle cx="248" cy="160" r="18" fill="#fff"/>
+          <path d="M128 222 Q200 300 272 222" stroke="#fff" stroke-width="22" fill="none" stroke-linecap="round"/>
+        </g>
+        <g id="nozzle">
+          <rect x="-34" y="-46" width="68" height="30" rx="8" fill="#1f2a44"/>
+          <path d="M-12 -16 L12 -16 L4 0 L-4 0 Z" fill="#3a4a70"/>
+          <circle cx="0" cy="2" r="3" fill="#ffb199"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+  <a href="#porque" class="scroll-hint" aria-label="Bajar">↓</a>
+</section>
+
+<!-- POR QUÉ -->
+<section id="porque" class="section">
+  <div class="wrap">
+    <p class="kicker reveal">01 · Por qué</p>
+    <h2 class="reveal">Una necesidad real, a un paso del instituto</h2>
+    <p class="sub reveal">España envejece, y los productos de apoyo comerciales no siempre se adaptan a cada persona ni están al alcance de todas. La impresión 3D permite fabricar soluciones personalizadas, baratas y rápidas.</p>
+    <div class="stats">
+      <div class="stat reveal"><span class="num" data-count="21.1" data-dec="1" data-suffix=" %">0</span><span class="lbl">de la población tiene 65 años o más</span></div>
+      <div class="stat reveal"><span class="num" data-count="30.9" data-dec="1" data-suffix=" %">0</span><span class="lbl">podría llegar a tenerlos en 2076 (INE, 2026)</span></div>
+      <div class="stat reveal"><span class="num" data-count="800000" data-prefix="+">0</span><span class="lbl">personas con Alzheimer en España (SEN)</span></div>
+      <div class="stat reveal"><span class="num" data-count="200000" data-prefix="+">0</span><span class="lbl">personas con Parkinson; unos 10.000 diagnósticos nuevos al año</span></div>
+    </div>
+    <div class="why-grid">
+      <article class="card reveal">
+        <div class="ico">🏫</div>
+        <h3>Encaja con el centro</h3>
+        <p>Amplía la identidad STEAM y solidaria del IES y convierte el mercadillo de piezas 3D para Ayudame3D en un proyecto curricular y estable.</p>
+      </article>
+      <article class="card reveal">
+        <div class="ico">🤝</div>
+        <h3>Aprender sirviendo</h3>
+        <p>El alumnado descubre para qué sirve lo que aprende y trabaja la empatía, la responsabilidad y la mirada hacia las personas mayores.</p>
+      </article>
+      <article class="card reveal">
+        <div class="ico">🌍</div>
+        <h3>Con referentes europeos</h3>
+        <p>Toma ideas de Finlandia (fenómenos), Dinamarca (FabLab@School), Países Bajos (retos) y del aprendizaje-servicio.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CÓMO -->
+<section id="como" class="section alt">
+  <div class="wrap">
+    <p class="kicker reveal">02 · Cómo</p>
+    <h2 class="reveal">Design Thinking en 6 semanas</h2>
+    <p class="sub reveal">Del 11 de enero al 19 de marzo de 2027. Equipos de 4 con roles rotativos y mentores de 1º de Bachillerato. Pulsa cada fase.</p>
+
+    <div class="phases reveal" role="tablist" aria-label="Fases del proyecto">
+      <button role="tab" class="phase" data-i="0" aria-selected="true"><b>0</b><span>Preparación</span></button>
+      <button role="tab" class="phase" data-i="1" aria-selected="false"><b>1</b><span>Empatiza</span></button>
+      <button role="tab" class="phase" data-i="2" aria-selected="false"><b>2</b><span>Define</span></button>
+      <button role="tab" class="phase" data-i="3" aria-selected="false"><b>3</b><span>Idea y diseña</span></button>
+      <button role="tab" class="phase" data-i="4" aria-selected="false"><b>4</b><span>Prototipa</span></button>
+      <button role="tab" class="phase" data-i="5" aria-selected="false"><b>5</b><span>Testea y entrega</span></button>
+      <button role="tab" class="phase" data-i="6" aria-selected="false"><b>6</b><span>Comparte</span></button>
+      <button role="tab" class="phase" data-i="7" aria-selected="false"><b>✓</b><span>Cierre</span></button>
+    </div>
+    <div class="phase-panel reveal" id="phasePanel" role="tabpanel" aria-live="polite"></div>
+
+    <h3 class="mini reveal">Roles en cada equipo</h3>
+    <div class="roles">
+      <div class="role reveal"><span>✏️</span><b>Diseñador/a CAD</b><p>Modela en Tinkercad.</p></div>
+      <div class="role reveal"><span>📏</span><b>Ingeniero/a de medidas</b><p>Medidas, tolerancias y costes.</p></div>
+      <div class="role reveal"><span>💬</span><b>Enlace con el usuario</b><p>Recoge necesidades y comprueba que se cumplen.</p></div>
+      <div class="role reveal"><span>📣</span><b>Comunicador/a</b><p>Memoria, ficha en inglés y presentación.</p></div>
+    </div>
+    <p class="note reveal">Los roles rotan (cada alumno pasa por al menos dos) y sirven para atender la diversidad: cada perfil tiene un lugar donde destacar.</p>
+
+    <div class="callout reveal">
+      <div class="callout-ico">🔁</div>
+      <div>
+        <h3>Reciprocidad</h3>
+        <p>En la segunda visita, los usuarios también enseñan algo al alumnado: un juego tradicional, una canción o cómo eran las herramientas de su juventud. Así se evita el paternalismo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MATERIAS -->
+<section id="materias" class="section">
+  <div class="wrap">
+    <p class="kicker reveal">03 · Materias</p>
+    <h2 class="reveal">Cuatro materias, un mismo reto</h2>
+    <p class="sub reveal">Tecnología coordina. Cada materia aporta lo suyo y lo evalúa dentro de su programación, sin nota aparte.</p>
+    <div class="subjects">
+      <article class="subject reveal" style="--c:#ff6b4a">
+        <div class="s-top"><span class="s-ico">🖨️</span><span class="s-ses">10 sesiones</span></div>
+        <h3>Tecnología y Digitalización</h3>
+        <p>Proceso tecnológico completo: necesidad, diseño en CAD 3D, prototipo y mejora, de forma segura y sostenible.</p>
+      </article>
+      <article class="subject reveal" style="--c:#22a06b">
+        <div class="s-top"><span class="s-ico">✋</span><span class="s-ses">3 sesiones</span></div>
+        <h3>Biología y Geología</h3>
+        <p>Anatomía de la mano y del aparato locomotor, y cómo el Alzheimer y el Parkinson afectan a la motricidad.</p>
+      </article>
+      <article class="subject reveal" style="--c:#3b6cf6">
+        <div class="s-top"><span class="s-ico">📐</span><span class="s-ses">4 sesiones</span></div>
+        <h3>Matemáticas</h3>
+        <p>Medidas, escalas, volumen, gramos de filamento y coste; estadística de las encuestas de satisfacción.</p>
+      </article>
+      <article class="subject reveal" style="--c:#9b5cf6">
+        <div class="s-top"><span class="s-ico">🇬🇧</span><span class="s-ses">2 sesiones</span></div>
+        <h3>Inglés</h3>
+        <p>Ficha técnica de cada producto en inglés, aprovechando la sección bilingüe.</p>
+      </article>
+    </div>
+    <p class="note reveal">+ 1 sesión de Tutoría y 2 salidas de media mañana al Centro de Día.</p>
+
+    <h3 class="mini reveal">Las 8 competencias clave (RD 217/2022)</h3>
+    <div class="comp reveal">
+      <span title="Diseño, medida, fabricación y biología aplicada"><b>STEM</b> Diseño, medida y fabricación</span>
+      <span title="CAD 3D, laminado, impresión y difusión en la web"><b>CD</b> CAD 3D e impresión</span>
+      <span title="Trabajo en equipo, autoevaluación, gestión de la frustración"><b>CPSAA</b> Equipo y frustración</span>
+      <span title="Aprendizaje-servicio, ODS, derechos de las personas con discapacidad"><b>CC</b> ApS y derechos</span>
+      <span title="Detección de una necesidad, propuesta de valor y presupuesto"><b>CE</b> Necesidad y presupuesto</span>
+      <span title="Entrevistas, memoria técnica, presentación oral"><b>CCL</b> Entrevistas y memoria</span>
+      <span title="Ficha técnica en inglés"><b>CP</b> Ficha en inglés</span>
+      <span title="Diseño estético y ergonómico de los objetos sensoriales"><b>CCEC</b> Diseño estético</span>
+    </div>
+  </div>
+</section>
+
+<!-- ODS -->
+<section id="ods" class="section alt">
+  <div class="wrap">
+    <p class="kicker reveal">04 · Agenda 2030</p>
+    <h2 class="reveal">Seis ODS, cada uno con su indicador</h2>
+    <p class="sub reveal">Cada objetivo tiene una meta concreta y un dato que se mide al final. Pasa el ratón o toca una tarjeta para darle la vuelta.</p>
+    <div class="ods-grid">
+      <button class="flip reveal" style="--c:#4C9F38"><div class="in"><div class="f"><b>3</b><span>Salud y bienestar</span></div><div class="bk"><p>Productos que devuelven autonomía para comer, beber o abrir una puerta.</p><small>📊 Productos en uso a los 3 meses</small></div></div></button>
+      <button class="flip reveal" style="--c:#C5192D"><div class="in"><div class="f"><b>4</b><span>Educación de calidad</span></div><div class="bk"><p>Aprendizaje-servicio: varias materias aplicadas a un problema real.</p><small>📊 Resultados de la rúbrica</small></div></div></button>
+      <button class="flip reveal" style="--c:#FD6925"><div class="in"><div class="f"><b>9</b><span>Industria, innovación e infraestructura</span></div><div class="bk"><p>CAD, fabricación aditiva y mejora iterativa; vocaciones STEAM.</p><small>📊 Prototipos e iteraciones por equipo</small></div></div></button>
+      <button class="flip reveal" style="--c:#DD1367"><div class="in"><div class="f"><b>10</b><span>Reducción de las desigualdades</span></div><div class="bk"><p>Productos personalizados y de bajo coste para personas dependientes.</p><small>📊 Coste por pieza frente al precio comercial</small></div></div></button>
+      <button class="flip reveal" style="--c:#BF8B2E"><div class="in"><div class="f"><b>12</b><span>Producción y consumo responsables</span></div><div class="bk"><p>PLA reciclado o biodegradable y reciclaje de prototipos fallidos.</p><small>📊 Gramos de material reciclado</small></div></div></button>
+      <button class="flip reveal" style="--c:#19486A"><div class="in"><div class="f"><b>17</b><span>Alianzas para lograr los objetivos</span></div><div class="bk"><p>Acuerdo IES–Centro de Día, con AMPA y familias; diseños en abierto.</p><small>📊 Firma y continuidad al curso siguiente</small></div></div></button>
+    </div>
+  </div>
+</section>
+
+<!-- EVALUACIÓN -->
+<section id="evaluacion" class="section">
+  <div class="wrap">
+    <p class="kicker reveal">05 · Evaluación</p>
+    <h2 class="reveal">Se evalúa en tres niveles</h2>
+    <p class="sub reveal">El aprendizaje, el impacto del servicio y la propia actividad, para que el Consejo Escolar decida su continuidad con datos.</p>
+    <div class="levels">
+      <div class="level reveal"><span class="lv">1</span><h3>Aprendizaje</h3><p>Competencias y saberes de cada materia.</p><small>Profesorado, alumnado y usuarios</small></div>
+      <div class="level reveal"><span class="lv">2</span><h3>Impacto del servicio</h3><p>¿Los productos resuelven necesidades reales?</p><small>Usuarios y terapeuta (comisión mixta)</small></div>
+      <div class="level reveal"><span class="lv">3</span><h3>La actividad</h3><p>¿Funciona y debe seguir en la PGA?</p><small>Claustro, CCP y Consejo Escolar</small></div>
+    </div>
+
+    <h3 class="mini reveal">Peso de cada criterio en la rúbrica</h3>
+    <div class="weights reveal" id="weights">
+      <div style="--w:30;--c:#ff6b4a"><span>Proceso de diseño</span><b>30 %</b></div>
+      <div style="--w:25;--c:#ff8f3f"><span>Producto final</span><b>25 %</b></div>
+      <div style="--w:20;--c:#22a06b"><span>Integración interdisciplinar</span><b>20 %</b></div>
+      <div style="--w:15;--c:#3b6cf6"><span>Equipo y compromiso social</span><b>15 %</b></div>
+      <div style="--w:10;--c:#9b5cf6"><span>Comunicación</span><b>10 %</b></div>
+    </div>
+
+    <details class="acc reveal">
+      <summary>Ver la rúbrica completa</summary>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Criterio (peso)</th><th>Excelente (4)</th><th>Notable (3)</th><th>Suficiente (2)</th><th>Insuficiente (1)</th></tr></thead>
+          <tbody>
+            <tr><td>Proceso de diseño (30 %)</td><td>Documenta todas las fases con 2 o más iteraciones justificadas</td><td>Todas las fases, 1 iteración</td><td>Documentación incompleta, sin iteración</td><td>No sigue el proceso</td></tr>
+            <tr><td>Producto final (25 %)</td><td>Funcional, seguro, ajustado a las medidas del usuario y validado por el terapeuta</td><td>Funcional con pequeños ajustes pendientes</td><td>Funciona parcialmente</td><td>No es funcional ni seguro</td></tr>
+            <tr><td>Integración interdisciplinar (20 %)</td><td>Justifica el diseño con la anatomía de la mano y cálculos correctos de escala, volumen y coste</td><td>Aplica ambos campos con algún error</td><td>Aplica solo uno</td><td>No los aplica</td></tr>
+            <tr><td>Trabajo en equipo y compromiso social (15 %)</td><td>Asume sus roles, ayuda a los demás y trata a los usuarios con empatía</td><td>Cumple sus roles con buena actitud</td><td>Participación irregular</td><td>No colabora</td></tr>
+            <tr><td>Comunicación (10 %)</td><td>Ficha en inglés correcta y exposición clara en la feria</td><td>Buena, con errores menores</td><td>Básica</td><td>No comunica</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Cada departamento incorpora su parte a los criterios de su programación (Orden 1712/2023): Tecnología, proceso y producto; Biología y Matemáticas, integración; Inglés, ficha técnica.</p>
+    </details>
+
+    <details class="acc reveal">
+      <summary>Ver los 9 instrumentos de evaluación</summary>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Instrumento</th><th>Qué recoge</th><th>Fase</th></tr></thead>
+          <tbody>
+            <tr><td>Cuaderno de ingeniería digital (portafolio en Aula Virtual)</td><td>Ficha del reto, bocetos, capturas CAD, cálculos e iteraciones</td><td>Todas</td></tr>
+            <tr><td>Rúbrica analítica</td><td>Calificación competencial del proyecto</td><td>Final</td></tr>
+            <tr><td>Lista de cotejo de seguridad en el taller</td><td>Uso correcto de impresoras y herramientas</td><td>Prototipa</td></tr>
+            <tr><td>Observación sistemática (diario del profesor)</td><td>Participación, rotación de roles, actitud en las visitas</td><td>Todas</td></tr>
+            <tr><td>Diana de coevaluación</td><td>Valoración del trabajo de los compañeros</td><td>Cierre</td></tr>
+            <tr><td>Autoevaluación con preguntas de reflexión</td><td>Metacognición y valores</td><td>Cierre</td></tr>
+            <tr><td>Checklist funcional validado por el terapeuta</td><td>Seguridad, ergonomía y adecuación al usuario</td><td>Testea</td></tr>
+            <tr><td>Encuesta de satisfacción con caritas (escala de emojis)</td><td>Opinión de los usuarios, adaptada al deterioro cognitivo</td><td>Entrega</td></tr>
+            <tr><td>Cuestionario a las familias</td><td>Valoración de la feria y del proyecto</td><td>Comparte</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </details>
+  </div>
+</section>
+
+<!-- REFLEXIÓN -->
+<section id="reflexion" class="section alt">
+  <div class="wrap">
+    <p class="kicker reveal">06 · Reflexión</p>
+    <h2 class="reveal">Riesgos, mirada crítica y aprendizaje</h2>
+    <p class="sub reveal">El proyecto es viable si se resuelven riesgos reales de capacidad, coordinación y seguridad.</p>
+
+    <div class="risks">
+      <article class="risk reveal"><h3>🖨️ Pocas impresoras</h3><p>Imprimir para todo 3º puede crear un cuello de botella.</p><p class="fix">Turnos, diseños pequeños, apoyo de mentores; si falta capacidad, un FabLab municipal o Ayudame3D.</p></article>
+      <article class="risk reveal"><h3>🗓️ Coordinar 4 departamentos</h3><p>Exige horas que el horario no contempla.</p><p class="fix">La CCP como espacio de coordinación y un calendario cerrado desde enero.</p></article>
+      <article class="risk reveal"><h3>⚠️ Seguridad de los productos</h3><p>No son sanitarios: un mal diseño podría causar una lesión o un atragantamiento.</p><p class="fix">Validación obligatoria del terapeuta; se descartan piezas pequeñas.</p></article>
+      <article class="risk reveal"><h3>🔒 Datos e imagen</h3><p>Se trabaja con personas dependientes y datos de salud.</p><p class="fix">Autorizaciones por escrito, fotos sin caras identificables, datos anonimizados.</p></article>
+      <article class="risk reveal"><h3>💛 Impacto emocional</h3><p>El alumnado se enfrenta al deterioro cognitivo.</p><p class="fix">Tutoría previa con Orientación y conversación después de cada visita.</p></article>
+      <article class="risk reveal"><h3>⏳ Que no dure</h3><p>Muchas actividades así desaparecen cuando se va el profesor que las impulsa.</p><p class="fix">Por eso deben quedar en el PEC y en la PGA, no solo en la buena voluntad de alguien.</p></article>
+    </div>
+
+    <blockquote class="quote reveal">
+      <p>“La organización educativa no es burocracia: es lo que convierte una buena intención en algo viable y duradero.”</p>
+      <footer>Lo que he aprendido como futuro docente</footer>
+    </blockquote>
+    <p class="sub center reveal">Antes pensaba que una buena actividad dependía sobre todo de una buena idea. Al diseñarla he visto que la idea es solo el principio: hacen falta órganos que la aprueben, documentos que la respalden, presupuesto, autorizaciones, coordinación entre departamentos y evaluación.</p>
+  </div>
+</section>
+
+<!-- DETALLE -->
+<section id="detalle" class="section">
+  <div class="wrap">
+    <p class="kicker reveal">07 · Para profundizar</p>
+    <h2 class="reveal">El documento completo, por partes</h2>
+    <p class="sub reveal">Todo el detalle organizativo y normativo, plegado para que solo abras lo que te interesa.</p>
+
+    <div class="accs">
+      <details class="acc reveal">
+        <summary>🏫 El centro y su PEC</summary>
+        <ul>
+          <li>Instituto público de Secundaria de Madrid. Nació en 1978 de un convenio entre el MEC y el Ministerio de Defensa y depende solo de Educación desde 1988.</li>
+          <li>Imparte ESO y Bachillerato (Ciencias de la Computación y Tecnología e Ingeniería). Centro bilingüe en inglés, con Sección y Programa.</li>
+          <li>Valores del PEC: <strong>excelencia educativa</strong>, <strong>vocaciones científicas y sociales</strong> y <strong>hábitos saludables</strong>. “Imprime Sonrisas” une las tres.</li>
+        </ul>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Ámbito</th><th>Qué hace el centro</th><th>Cómo lo usa esta actividad</th></tr></thead>
+          <tbody>
+            <tr><td>Plan STEM/STEAM</td><td>Jornada STEAM, CanSat, HPCodeWars, olimpiadas</td><td>La impresión 3D y el diseño refuerzan la línea STEAM</td></tr>
+            <tr><td>Solidaridad</td><td>Mercadillo de piezas 3D a favor de Ayudame3D</td><td>El precedente se convierte en proyecto curricular y estable</td></tr>
+            <tr><td>Proyección internacional</td><td>Global Classrooms, MIT Global Teaching Labs</td><td>Usa modelos de Finlandia, Dinamarca y Países Bajos</td></tr>
+            <tr><td>Bilingüismo</td><td>Sección y Programa bilingüe en inglés</td><td>Ficha técnica de cada producto en inglés</td></tr>
+            <tr><td>Deporte y salud</td><td>Programa IPAFD, actividades en la Casa de Campo</td><td>Promueve el bienestar y la autonomía de los mayores</td></tr>
+          </tbody>
+        </table></div>
+        <p class="note">La web del centro no publica el PEC, la PGA, el RRI/NOF ni el Plan de Convivencia. La propuesta se basa en la información pública del centro, los modelos de la Unidad 3 y la normativa de la Comunidad de Madrid; se contrastará con el equipo directivo durante las prácticas.</p>
+      </details>
+
+      <details class="acc reveal">
+        <summary>🏛️ Órganos de gobierno</summary>
+        <p>El Consejo Escolar aprueba y evalúa la actividad; la Jefatura de Estudios y el DACE la coordinan, y el Departamento de Tecnología la lidera.</p>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Tipo</th><th>Órgano</th><th>Papel en la actividad</th></tr></thead>
+          <tbody>
+            <tr><td>Unipersonal</td><td>Director/a</td><td>Firma el acuerdo con el Centro de Día e incluye la actividad en la PGA (art. 132 LOE-LOMLOE)</td></tr>
+            <tr><td>Unipersonal</td><td>Jefatura de Estudios</td><td>Coordina horarios entre las cuatro materias, las sesiones conjuntas y las salidas</td></tr>
+            <tr><td>Unipersonal</td><td>Secretaría</td><td>Presupuesto, seguro escolar y Proyecto de Gestión</td></tr>
+            <tr><td>Colegiado</td><td>Consejo Escolar</td><td>Aprueba la actividad y la colaboración externa; la evalúa en la memoria final (art. 127)</td></tr>
+            <tr><td>Colegiado</td><td>Claustro de Profesores</td><td>Aprueba los aspectos educativos y formula propuestas a la PGA (art. 129)</td></tr>
+            <tr><td>Otros</td><td>DACE</td><td>Calendario, salidas, autorizaciones de las familias</td></tr>
+            <tr><td>Otros</td><td>CCP</td><td>Coordinación entre departamentos</td></tr>
+            <tr><td>Otros</td><td>Coordinador/a TIC (CompDigEdu)</td><td>Impresoras 3D, software y Aula Virtual</td></tr>
+            <tr><td>Otros</td><td>Tutores de 3º y Orientación</td><td>Preparación emocional de la visita y atención a la diversidad</td></tr>
+            <tr><td>Otros</td><td>AMPA</td><td>Apoyo económico, difusión a las familias y voluntariado en la feria</td></tr>
+          </tbody>
+        </table></div>
+      </details>
+
+      <details class="acc reveal">
+        <summary>📁 Documentos y comisiones</summary>
+        <h4>Documentos de centro implicados</h4>
+        <ul>
+          <li><strong>PEC:</strong> valores y líneas STEAM. Incluye el <strong>Plan IncluYO</strong> (Decreto 23/2023), el <strong>Plan de Convivencia</strong> (Decreto 32/2019), el <strong>Plan de Acción Tutorial</strong> y el <strong>Plan Digital de Centro</strong> (CompDigEdu).</li>
+          <li><strong>PGA:</strong> programa anual de actividades complementarias y extraescolares.</li>
+          <li><strong>NOF/RRI:</strong> salidas, autorizaciones, uso del aula-taller y seguridad con las impresoras.</li>
+          <li><strong>Proyecto de Gestión:</strong> presupuesto de filamento, material y seguro.</li>
+          <li><strong>Programaciones didácticas de 3º ESO</strong> de las cuatro materias.</li>
+          <li><strong>Memoria final de curso:</strong> evaluación y propuesta de continuidad.</li>
+        </ul>
+        <h4>Comisiones</h4>
+        <ul>
+          <li><strong>Comisión de Convivencia del Consejo Escolar:</strong> clima en las sesiones con mentores y en las visitas.</li>
+          <li><strong>Comisión Económica:</strong> aprobación y control del gasto.</li>
+          <li><strong>Equipo STEAM / CompDigEdu:</strong> apoyo técnico, mantenimiento de impresoras y formación del profesorado.</li>
+          <li><strong>Comisión mixta IES–Centro de Día</strong> (nueva): Jefatura, profesor coordinador de Tecnología y terapeuta o fisioterapeuta. Valida necesidades, calendario y seguridad de los productos.</li>
+        </ul>
+      </details>
+
+      <details class="acc reveal">
+        <summary>🧩 Departamentos y saberes</summary>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Departamento</th><th>Aportación</th></tr></thead>
+          <tbody>
+            <tr><td>Tecnología (coordina)</td><td>Resolución de problemas, CAD 3D, fabricación aditiva, tecnología sostenible (saberes A, B y E del RD 217/2022)</td></tr>
+            <tr><td>Biología y Geología</td><td>Anatomía y fisiología de la mano y del aparato locomotor; sistema nervioso, Alzheimer y Parkinson; envejecimiento activo</td></tr>
+            <tr><td>Matemáticas</td><td>Sentido de la medida (tolerancias), espacial (geometría 3D y escalas), numérico (presupuesto) y estocástico (encuestas)</td></tr>
+            <tr><td>Inglés</td><td>Ficha técnica de cada producto en inglés (sección bilingüe)</td></tr>
+            <tr><td>DACE y Orientación</td><td>Organización de salidas, atención a la diversidad y preparación emocional</td></tr>
+          </tbody>
+        </table></div>
+      </details>
+
+      <details class="acc reveal">
+        <summary>⚖️ Legislación</summary>
+        <p>Cuatro bloques normativos: educativo estatal, educativo de la Comunidad de Madrid, protección de datos e imagen, y discapacidad y dependencia.</p>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Bloque</th><th>Norma</th><th>Para qué sirve aquí</th></tr></thead>
+          <tbody>
+            <tr><td>Estatal</td><td>LO 2/2006 de Educación, modificada por la LO 3/2020 (LOMLOE)</td><td>PEC y PGA (arts. 121 y 125); competencias del Consejo Escolar, Claustro y Dirección (arts. 127, 129 y 132)</td></tr>
+            <tr><td>Estatal</td><td>RD 217/2022, de 29 de marzo</td><td>Enseñanzas mínimas de la ESO: competencias clave, perfil de salida y saberes básicos</td></tr>
+            <tr><td>Estatal</td><td>RD 83/1996, de 26 de enero</td><td>Reglamento Orgánico de los IES: DACE, CCP y departamentos</td></tr>
+            <tr><td>Madrid</td><td>Decreto 65/2022, de 20 de julio</td><td>Ordenación y currículo de la ESO en la Comunidad de Madrid</td></tr>
+            <tr><td>Madrid</td><td>Orden 1712/2023, de 19 de mayo</td><td>Organización, funcionamiento y evaluación en la ESO</td></tr>
+            <tr><td>Madrid</td><td>Decreto 32/2019, de 9 de abril</td><td>Marco regulador de la convivencia</td></tr>
+            <tr><td>Madrid</td><td>Decreto 23/2023, de 22 de marzo</td><td>Atención a las diferencias individuales (Plan IncluYO)</td></tr>
+            <tr><td>Datos e imagen</td><td>Reglamento (UE) 2016/679 (RGPD)</td><td>Datos de alumnado y usuarios; los de salud son especialmente protegidos</td></tr>
+            <tr><td>Datos e imagen</td><td>LO 3/2018 (LOPDGDD)</td><td>Consentimientos, derechos digitales</td></tr>
+            <tr><td>Datos e imagen</td><td>LO 1/1982</td><td>Honor, intimidad y propia imagen: fotos y difusión en la web</td></tr>
+            <tr><td>Discapacidad</td><td>RDL 1/2013</td><td>Derechos de las personas con discapacidad; accesibilidad y diseño para todos</td></tr>
+            <tr><td>Dependencia</td><td>Ley 39/2006</td><td>Autonomía personal y dependencia: marco de los centros de día</td></tr>
+            <tr><td>Internacional</td><td>Convención de la ONU sobre los Derechos de las Personas con Discapacidad (2006)</td><td>Marco internacional, ratificado por España</td></tr>
+            <tr><td>Norma técnica</td><td>UNE-EN ISO 9999</td><td>Clasificación de productos de apoyo; el alumnado cataloga con ella sus diseños</td></tr>
+          </tbody>
+        </table></div>
+      </details>
+
+      <details class="acc reveal">
+        <summary>🎯 Objetivos</summary>
+        <p><strong>Objetivo general.</strong> Diseñar y fabricar con impresión 3D, desde un enfoque multidisciplinar, productos de apoyo y objetos de estimulación sensorial personalizados para los usuarios del Centro de Día Pirámides, desarrollando competencias tecnológicas, científicas y matemáticas junto con valores de empatía, inclusión y compromiso social.</p>
+        <ol>
+          <li><strong>Tecnología y Digitalización:</strong> aplicar el proceso tecnológico completo con CAD 3D y fabricación aditiva, de forma segura y sostenible.</li>
+          <li><strong>Biología y Geología:</strong> comprender la anatomía de la mano y cómo el Alzheimer y el Parkinson afectan a la motricidad y la autonomía.</li>
+          <li><strong>Matemáticas:</strong> usar medidas, escalas, geometría espacial y costes, y analizar con estadística la satisfacción de los usuarios.</li>
+          <li><strong>Inglés:</strong> redactar en inglés la ficha técnica de cada producto.</li>
+          <li><strong>Convivencia:</strong> relaciones respetuosas entre etapas y entre generaciones.</li>
+          <li><strong>Valores:</strong> sensibilizar sobre envejecimiento, discapacidad, dependencia y consumo responsable.</li>
+        </ol>
+      </details>
+
+      <details class="acc reveal">
+        <summary>🧭 Metodologías y referentes</summary>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Metodología</th><th>Para qué se usa</th><th>Referente</th></tr></thead>
+          <tbody>
+            <tr><td>Aprendizaje-Servicio</td><td>Marco general: aprender prestando un servicio real</td><td>EE. UU. y Europa</td></tr>
+            <tr><td>Design Thinking</td><td>Ordena las fases: Empatiza, Define, Idea, Prototipa, Testea</td><td>Stanford d.school, FabLabs</td></tr>
+            <tr><td>Aprendizaje basado en retos</td><td>Cada equipo resuelve el reto de un usuario, que valida la solución</td><td>Países Bajos</td></tr>
+            <tr><td>Cooperativo con roles</td><td>Equipos de 4 con roles rotativos y mentoría de 1º de Bachillerato</td><td>Dinamarca (FabLab@School)</td></tr>
+            <tr><td>Aula invertida</td><td>Tutoriales de Tinkercad en casa; en clase se diseña</td><td>—</td></tr>
+          </tbody>
+        </table></div>
+        <div class="table-wrap"><table>
+          <thead><tr><th>País</th><th>Modelo</th><th>Qué tomamos</th></tr></thead>
+          <tbody>
+            <tr><td>Finlandia</td><td>Módulos multidisciplinares por fenómenos</td><td>Un fenómeno real estudiado desde varias materias</td></tr>
+            <tr><td>Dinamarca</td><td>FabLab@School y Teknologiforståelse</td><td>Fabricación digital para resolver problemas reales</td></tr>
+            <tr><td>Países Bajos</td><td>Challenge-based learning en Secundaria</td><td>Un reto con un usuario externo que valida la solución</td></tr>
+            <tr><td>EE. UU. y Europa</td><td>Service-learning</td><td>Aprender prestando un servicio a la comunidad</td></tr>
+          </tbody>
+        </table></div>
+      </details>
+
+      <details class="acc reveal">
+        <summary>🧰 Recursos y presupuesto</summary>
+        <ul>
+          <li><strong>Humanos:</strong> profesorado de las cuatro materias, tutores de 3º, orientador/a, coordinador/a TIC, mentores de 1º de Bachillerato, terapeuta y fisioterapeuta del Centro de Día, voluntarios del AMPA.</li>
+          <li><strong>Materiales:</strong> impresoras 3D del aula-taller, pies de rey y cintas métricas, PLA reciclado o biodegradable, materiales con textura.</li>
+          <li><strong>Digitales:</strong> Tinkercad, Cura o PrusaSlicer, Aula Virtual de EducaMadrid, formularios de encuesta, web del proyecto.</li>
+          <li><strong>Espacios:</strong> aula-taller, aula de informática, Centro de Día, salón de actos o hall para la feria.</li>
+        </ul>
+        <div class="budget">
+          <div><span>Filamento (~5 kg)</span><b>125 €</b></div>
+          <div><span>Material sensorial y consumibles</span><b>75 €</b></div>
+          <div><span>Feria</span><b>50 €</b></div>
+          <div class="total"><span>Total estimado</span><b>250 €</b></div>
+        </div>
+        <p class="note">Cubierto por el Proyecto de Gestión con apoyo del AMPA. Las salidas se hacen en transporte público. Cifra orientativa: si hubiera que comprar impresoras, el coste cambiaría mucho.</p>
+      </details>
+
+      <details class="acc reveal">
+        <summary>📊 Evaluación de la actividad para la PGA</summary>
+        <ul>
+          <li>Se recogen los indicadores de los ODS: productos en uso a los 3 meses, coste por pieza y gramos reciclados.</li>
+          <li>La comisión mixta redacta un informe que, con los resultados, entra en la memoria final.</li>
+          <li>El Consejo Escolar la evalúa (art. 127 LOE-LOMLOE) y decide si pasa a ser permanente en la PGA.</li>
+        </ul>
+        <p class="note"><strong>Limitaciones:</strong> no he tenido acceso al PEC ni a la PGA reales del centro, porque no están publicados. El presupuesto es una estimación. Lo primero en las prácticas sería contrastarlo con el equipo directivo.</p>
+      </details>
+
+      <details class="acc reveal">
+        <summary>📚 Fuentes (APA 7)</summary>
+        <h4>Centro y entidad colaboradora</h4>
+        <ul class="refs">
+          <li>IES Gran Capitán. (s. f.). <em>Página web del centro</em>. EducaMadrid. <a href="https://www.educa2.madrid.org/web/centro.ies.grancapitan.madrid" target="_blank" rel="noopener">enlace</a></li>
+          <li>Centro de Día Pirámides. (s. f.). <em>Centro de día para mayores en Arganzuela</em>. <a href="https://www.centrodediapiramides.com/" target="_blank" rel="noopener">enlace</a></li>
+        </ul>
+        <h4>Datos de contexto</h4>
+        <ul class="refs">
+          <li>Instituto Nacional de Estadística. (2026, 17 de junio). <em>Proyecciones de población 2026-2076</em> [Nota de prensa]. <a href="https://ine.es/dyngs/Prensa/PROP20262076.htm" target="_blank" rel="noopener">enlace</a></li>
+          <li>The Objective. (2026, 10 de abril). <em>Los diagnósticos de párkinson en España se duplican desde 2012</em> (datos de la SEN). <a href="https://theobjective.com/sociedad/ciencia/2026-04-10/diagnosticos-parkinson-espana-duplican-2012/" target="_blank" rel="noopener">enlace</a></li>
+          <li>Servicio de Información sobre Discapacidad. (2025, 15 de junio). <em>La mitad de las personas que están comenzando a padecer alzhéimer todavía no lo saben</em>. <a href="https://sid-inico.usal.es/noticias/la-mitad-de-las-personas-que-estan-comenzando-a-padecer-alzheimer-todavia-no-lo-saben/" target="_blank" rel="noopener">enlace</a></li>
+          <li>Naciones Unidas. (s. f.). <em>Objetivos de Desarrollo Sostenible</em>. <a href="https://www.un.org/sustainabledevelopment/es/objetivos-de-desarrollo-sostenible/" target="_blank" rel="noopener">enlace</a></li>
+        </ul>
+        <h4>Referentes pedagógicos internacionales</h4>
+        <ul class="refs">
+          <li>Schaffar, B., y Wolff, L.-A. (2024). Phenomenon-based learning in Finland: A critical overview of its historical and philosophical roots. <em>Cogent Education, 11</em>(1), 2309733. <a href="https://doi.org/10.1080/2331186X.2024.2309733" target="_blank" rel="noopener">doi</a></li>
+          <li>Symeonidis, V., y Schwarz, J. F. (2016). Phenomenon-based teaching and learning through the pedagogical lenses of phenomenology: The recent curriculum reform in Finland. <em>Forum Oświatowe, 28</em>(2), 31-47.</li>
+          <li>Teacher Magazine. (s. f.). <em>What is Finland's phenomenon-based learning approach?</em> <a href="https://www.teachermagazine.com/au_en/articles/what-is-finlands-phenomenon-based-learning-approach" target="_blank" rel="noopener">enlace</a></li>
+          <li>Schutte, B., Bayram, D., Vennix, J., y van der Veen, J. (2025). Exploring the implementation of challenge-based learning for sustainability education in Dutch secondary education: Teachers' experiences. <em>Environmental Education Research, 31</em>(6), 1166-1192.</li>
+          <li>Edge Foundation. (s. f.). <em>Project-based learning at Hellerup School, Denmark</em>. <a href="https://www.edge.co.uk/documents/154/Project_Based_Learning_at_Hellerup_School_Denmark.pdf" target="_blank" rel="noopener">enlace</a></li>
+        </ul>
+        <h4>Normativa</h4>
+        <ul class="refs">
+          <li>Ley Orgánica 2/2006, de 3 de mayo, de Educación, modificada por la Ley Orgánica 3/2020, de 29 de diciembre (LOMLOE).</li>
+          <li>Real Decreto 217/2022, de 29 de marzo, de ordenación y enseñanzas mínimas de la ESO. <a href="https://www.boe.es/boe/dias/2022/03/30/pdfs/BOE-A-2022-4975.pdf" target="_blank" rel="noopener">BOE</a></li>
+          <li>Real Decreto 83/1996, de 26 de enero, Reglamento Orgánico de los Institutos de Educación Secundaria.</li>
+          <li>Decreto 65/2022, de 20 de julio, ordenación y currículo de la ESO en la Comunidad de Madrid. <a href="https://www.bocm.es/boletin/CM_Orden_BOCM/2022/07/26/BOCM-20220726-2.PDF" target="_blank" rel="noopener">BOCM</a></li>
+          <li>Orden 1712/2023, de 19 de mayo, organización, funcionamiento y evaluación en la ESO. <a href="https://www.bocm.es/boletin/CM_Orden_BOCM/2023/05/31/BOCM-20230531-17.PDF" target="_blank" rel="noopener">BOCM</a></li>
+          <li>Decreto 32/2019, de 9 de abril, marco regulador de la convivencia en los centros docentes de la Comunidad de Madrid.</li>
+          <li>Decreto 23/2023, de 22 de marzo, atención educativa a las diferencias individuales del alumnado. <a href="https://www.bocm.es/boletin/CM_Orden_BOCM/2023/03/24/BOCM-20230324-1.PDF" target="_blank" rel="noopener">BOCM</a></li>
+          <li>Reglamento (UE) 2016/679 (RGPD); Ley Orgánica 3/2018 (LOPDGDD); Ley Orgánica 1/1982.</li>
+          <li>Real Decreto Legislativo 1/2013; Ley 39/2006; Convención de la ONU sobre los Derechos de las Personas con Discapacidad (2006); Norma UNE-EN ISO 9999.</li>
+        </ul>
+      </details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div>
+      <p class="brand"><span class="brand-dot" aria-hidden="true"></span>Imprime Sonrisas</p>
+      <p>Actividad 2 · Propuesta de actividad complementaria y/o transversal<br>Organización Educativa · Máster de Profesorado de ESO (Tecnología)<br>Universidad Camilo José Cela · Curso 2026/2027</p>
+    </div>
+    <div>
+      <p><strong>Jaime Correa Escribano</strong> · Grupo 2</p>
+      <p>Centro: <a href="https://www.educa2.madrid.org/web/centro.ies.grancapitan.madrid" target="_blank" rel="noopener">IES Gran Capitán</a> (pública, Comunidad de Madrid)<br>Entidad colaboradora: <a href="https://www.centrodediapiramides.com/" target="_blank" rel="noopener">Centro de Día Pirámides</a>, C/ Melilla 5, Arganzuela</p>
+    </div>
+  </div>
+  <p class="wrap tiny">Propuesta académica. Los colores de los ODS siguen la guía de Naciones Unidas.</p>
+</footer>
+
+<script src="script.js?v=2"></script>
+</body>
+</html>
