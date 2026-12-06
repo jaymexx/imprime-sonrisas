@@ -147,20 +147,23 @@ h2{font-size:clamp(2rem,4.5vw,3.2rem);font-weight:800;max-width:22ch}
 
 /* accordions */
 .accs{display:grid;gap:.8rem}
-.acc{background:#fff;border:1px solid var(--line);border-radius:18px;margin-top:1rem;box-shadow:var(--shadow);overflow:hidden}
+/* el relleno lateral va en la tarjeta, así ningún hijo (h4, ul, p, tabla) puede quedar pegado al borde */
+.acc{background:#fff;border:1px solid var(--line);border-radius:18px;margin-top:1rem;box-shadow:var(--shadow);overflow:hidden;padding:0 1.4rem}
+.acc[open]{padding-bottom:1.4rem}
 .accs .acc{margin-top:0}
-.acc summary{cursor:pointer;list-style:none;padding:1.15rem 1.4rem;font-family:var(--head);font-weight:700;font-size:1.12rem;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.acc summary{cursor:pointer;list-style:none;padding:1.15rem 1.4rem;margin:0 -1.4rem;font-family:var(--head);font-weight:700;font-size:1.12rem;display:flex;justify-content:space-between;align-items:center;gap:1rem}
 .acc summary::-webkit-details-marker{display:none}
 .acc summary::after{content:"+";font-size:1.5rem;font-weight:500;width:34px;height:34px;flex:none;display:grid;place-items:center;border-radius:50%;background:var(--bg-alt);transition:transform .3s,background .3s}
 .acc[open] summary::after{transform:rotate(45deg);background:var(--ink);color:#fff}
 .acc summary:hover::after{background:#ffe3d9}
-.acc>*:not(summary){margin-left:1.4rem;margin-right:1.4rem}
-.acc>*:last-child{margin-bottom:1.4rem}
+.acc>*:last-child{margin-bottom:0}
+.acc>summary+*{margin-top:.2rem}
 .acc[open]>*:not(summary){animation:swap .4s ease}
-.acc ul,.acc ol{padding-left:1.2rem;color:var(--ink-2)}
-.acc li{margin:.35rem 0}
-.acc p{color:var(--ink-2)}
-.acc h4{font-size:1rem;margin:1.2rem 0 .3rem;color:var(--ink)}
+.acc ul,.acc ol{padding-left:1.3rem;margin:.6rem 0 1rem;color:var(--ink-2)}
+.acc li{margin:.45rem 0;padding-left:.2rem}
+.acc p{color:var(--ink-2);margin:.6rem 0}
+.acc h4{font-size:1rem;margin:1.4rem 0 .4rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--ink)}
+.acc>summary+h4{margin-top:.2rem;padding-top:0;border-top:0}
 .refs li{font-size:.92rem}
 .refs a{color:var(--coral);font-weight:600}
 .table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;margin-top:.8rem;margin-bottom:.8rem}
